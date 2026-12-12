@@ -1,5 +1,5 @@
 ARG GHC_VERSION=9.14.1
-ARG CABAL_VERSION=3.16.1.0
+ARG CABAL_VERSION=3.18.2.0
 ARG STACK_VERSION=3.11.1
 ARG LLVM_VERSION=22
 
@@ -182,7 +182,7 @@ COPY --from=bootstrap-cabal /root/.local/bin/cabal /usr/local/bin/cabal
 
 ## Rebuild Cabal (the tool) with the GHC target version
 RUN cabal update \
-  && cabal install --allow-newer --constraint 'Cabal-syntax<3.17' "cabal-install-$CABAL_VERSION"
+  && cabal install --constraint 'Cabal-syntax<3.19' "cabal-install-$CABAL_VERSION"
 
 FROM ghc-stage1 AS test
 

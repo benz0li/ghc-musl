@@ -1,7 +1,7 @@
 .env:
   variables:
-    GHC_VERSION: "9.12.5"
-    TAG_VER_MAJ_MIN: "true"
+    GHC_VERSION: "9.14.1"
+    TAG_VER_MAJ_MIN: "false"
     TAG_VER_MAJ: "false"
     TAG_LATEST: "false"
     HLS_VERSION: "2.15.0.0"
