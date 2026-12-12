@@ -6,6 +6,7 @@ Topmost entry = Tag `latest`
 |:-----------|:---------|:-----------|:---- |:-------------|
 | 9.14.2     | 3.18.2.0 | 3.11.1     | 22   | Alpine 3.25  |
 | 9.14.1     | 3.16.1.0 | 3.11.1     | 22   | Alpine 3.24  |
+| 9.12.5     | 3.14.2.0 | 3.11.1     | 20   | Alpine 3.25  |
 | 9.12.4     | 3.14.2.0 | 3.11.1     | 20   | Alpine 3.25  |
 | 9.12.3     | 3.14.2.0 | 3.9.3      | 20   | Alpine 3.23  |
 | 9.12.2     | 3.14.2.0 | 3.7.1      | 20   | Alpine 3.23  |
@@ -83,7 +84,7 @@ The built-in version of `cabal-install` is no longer supported:
 * Images based on Alpine 3.{17,18}: Package pkgconf downgraded to v1.8.1
   * Due to <https://github.com/haskell/cabal/issues/8923>
 * Linux/RISC-V (64-bit, `linux/riscv64`) images for GHC versions
-  9.12.{1,2,3,4} and 9.14.{1,2} built with `--flavour=quick+llvm`
+  9.12.{1,2,3,4,5} and 9.14.{1,2} built with `--flavour=quick+llvm`
   * Due to <https://gitlab.haskell.org/ghc/ghc/-/issues/25594>
 
 ## Experimental
